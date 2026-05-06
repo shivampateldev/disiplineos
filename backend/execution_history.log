@@ -1,0 +1,268 @@
+[2026-05-04 10:18:13]
+Inputs: Energy=4, ImportantDay=True
+Mode: Push
+Input Friction: low
+First Task Resistance: no
+Starter Task: Open Complex Code and review the first step
+Action Prompt: Start now: Open Complex Code and review the first step.
+Continuation: Continue with the next step you see. Good—keep going. Stay on this—momentum matters. Stick with it until it feels easier to continue.
+Fallback: Too heavy? Switch to: Just open the task and look at it.
+Duration (min): None
+Stop Reason: None
+Reason: You'll need to push today due to high demands, but since you're not at full energy, keep your effort controlled.
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=4, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): 3
+Stop Reason: got stuck
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: Email team
+Action Prompt: Start now: Email team.
+Continuation: Continue with the next step you see. Good—keep going. Stay on this—momentum matters. Stick with it until it feels easier to continue.
+Fallback: None
+Duration (min): None
+Stop Reason: None
+Reason: Today is a lighter day — use it to move comfortably without pressure.
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): 1
+Stop Reason: got distracted
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=3, ImportantDay=True
+Mode: Recovery
+Input Friction: low
+First Task Resistance: no
+Starter Task: Open Deep Research and review the first step
+Action Prompt: Start now: Open Deep Research and review the first step.
+Continuation: Continue with the next step you see. Good—keep going. Stay on this—momentum matters. Stick with it until it feels easier to continue.
+Fallback: Too heavy? Switch to: Just open the task and look at it.
+Duration (min): None
+Stop Reason: None
+Reason: Focus only on what's necessary today. Keep effort controlled.
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=3, ImportantDay=False
+Mode: Recovery
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): 6
+Stop Reason: felt too hard
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=8, ImportantDay=True
+Mode: Push
+Input Friction: low
+First Task Resistance: no
+Starter Task: Building API
+Action Prompt: Focus now: Building API.
+Continuation: Continue with the next step you see. Good—keep going. Stay on this—momentum matters. Stick with it until it feels easier to continue.
+Fallback: None
+Duration (min): None
+Stop Reason: None
+Reason: You’re in a strong state and your work demands it — this is a good time to push forward.
+----------------------------------------
+[2026-05-04 10:18:13]
+Inputs: Energy=8, ImportantDay=False
+Mode: Push
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): 20
+Stop Reason: none
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:17:05]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got stuck
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:17:07]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got distracted
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:17:09]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: felt too hard
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:17:11]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: lost interest
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:06]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got stuck
+Resumed: N/A
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:08]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got distracted
+Resumed: N/A
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:10]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: felt too hard
+Resumed: N/A
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:12]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: lost interest
+Resumed: N/A
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:36]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got stuck
+Resumed: True
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:38]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: got distracted
+Resumed: True
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:40]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: felt too hard
+Resumed: True
+Reason: Feedback received
+----------------------------------------
+[2026-05-04 11:40:42]
+Inputs: Energy=5, ImportantDay=False
+Mode: Steady
+Input Friction: low
+First Task Resistance: no
+Starter Task: None
+Action Prompt: None
+Continuation: None
+Fallback: None
+Duration (min): None
+Stop Reason: lost interest
+Resumed: True
+Reason: Feedback received
+----------------------------------------

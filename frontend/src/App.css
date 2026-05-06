@@ -1,0 +1,165 @@
+:root {
+  --bg-color: #f4f4f5;
+  --card-bg: #ffffff;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --accent-color: #2563eb;
+  --accent-hover: #1d4ed8;
+  --border-radius: 12px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.main-content {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.input-form h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+select {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d4d4d8;
+  font-size: 1rem;
+  background-color: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  color: white;
+  margin-top: 1rem;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #e4e4e7;
+  color: var(--text-primary);
+  margin-top: 2rem;
+}
+
+.btn-secondary:hover {
+  background-color: #d4d4d8;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  word-wrap: break-word;
+}
+
+.output-view {
+  text-align: center;
+}
+
+.mode-badge h1 {
+  font-size: 2.5rem;
+  margin: 0 0 1.5rem 0;
+  color: var(--accent-color);
+}
+
+.reason-card {
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--accent-color);
+  text-align: left;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.plan-details {
+  text-align: left;
+  background-color: #f4f4f5;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.plan-details h3 {
+  margin-top: 0;
+}
+
+.plan-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-details li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.plan-details li:last-child {
+  border-bottom: none;
+}

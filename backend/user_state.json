@@ -1,0 +1,13 @@
+{
+    "push_bias": 0.0,
+    "recovery_bias": 0.0,
+    "strain_sensitivity": 1.0,
+    "feedback_history": [
+        false,
+        false,
+        false,
+        false,
+        false
+    ],
+    "total_feedbacks": 27
+}
